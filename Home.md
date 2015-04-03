@@ -21,7 +21,7 @@ To get a list of the available CMDLETs in this library, type:  Get-Help HPIC
 To get help for a specific command, type:  Get-Help [verb]-HPIC[noun]
 To get extended help for a specific command, type:  Get-Help [verb]-HPIC[noun] -full
 
-The Insight Control server provisioning REST API specification, available at [url:http://h17007.www1.hp.com/docs/enterprise/servers/icsp/7.4/api_reference/index.html], documents the REST APIs behind these bindings and contains the detailed information about the data returned by them.
+The Insight Control server provisioning REST API specification, available at http://h17007.www1.hp.com/docs/enterprise/servers/icsp/7.4/api_reference/index.html, documents the REST APIs behind these bindings and contains the detailed information about the data returned by them.
 
 | Name | Category |Module | Synopsis |
 |---------------|------------|-------------|------------|
